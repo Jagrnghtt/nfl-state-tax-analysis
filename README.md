@@ -18,6 +18,6 @@ Measures of central tendency and spread, comparisons across teams, and a discuss
 - `Presentation.pptx`: the slide deck
 
 ## Key finding
-_Add one or two sentences from your conclusion here._
+While playing in a low- or no-tax state gives individual players a much larger paycheck, that benefit does not give NFL teams a competitive advantage. Unlike in the NHL, the NFL's hard salary cap levels the playing field, so lower state taxes do not lead to higher team payrolls, more wins, or extra playoff appearances.
 
 Tools: Excel, Google Docs/Slides.
